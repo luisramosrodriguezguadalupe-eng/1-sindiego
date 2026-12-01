@@ -1,0 +1,26 @@
+.tabla{
+	font-weight:bold;
+	text-align:center;
+}
+.a3{
+	color:red ;
+	font-weight:bold;
+}
+
+th{
+	background-color:#99ff99;
+	font-weight:bold;
+}
+
+#a2{
+	background-color:#65feff;
+	font-weight:bold;
+	text-align:left;
+}
+
+#a4{
+	background-color:#ff99ff;
+	font-weight:bold;
+	text-align:right; 
+	vertical-align: bottom;
+}
